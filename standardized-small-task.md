@@ -25,4 +25,4 @@
 
 | 类别 | 对象 | 状态 |
 |------|------|------|
-| 测评报告 | 站点 / 产品 | 待建（game 组已撤，等新对象） |
+| 测评报告 | 业务平台 Lite（qtdata / qtclass / qtcloud / qtconsult） | 已开放——四本任务书已上架 qtclass lite 货架，库存见 qtcloud-crowd lite |
