@@ -28,5 +28,7 @@ qtcrowd 站点任务清单与本仓解耦（已下线）。
 
 ## 当前状态
 
-来源 `quanttide-tech`：网站测评类别（`categories/trial-website.md`）+ 四本试用任务书
-（量潮数据 / 量潮课堂 / 量潮云 / 量潮咨询的 Lite 站）。
+来源 `quanttide-tech`：三个类别模板——网站测评（`trial-website.md`）、作品发行
+（`novel-distribution.md`）、从用户到贡献者（`contribution.md`），对应七本任务书：
+量潮数据 / 量潮课堂 / 量潮云 / 量潮咨询的 Lite 站试用四本，小说发行一本，
+量潮课堂 Site 与 Lite 各提一个 Issue 两本。
