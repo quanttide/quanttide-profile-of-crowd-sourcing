@@ -5,6 +5,7 @@ status: 待认领
 published: true
 requirement: precise
 acceptance: closed
+summary: 试用 lite.data.cloud.quanttide.com，帮我们发现它有什么用。
 ---
 
 # 测评量潮数据 Lite
