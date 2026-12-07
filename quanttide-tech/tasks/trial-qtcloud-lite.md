@@ -1,8 +1,13 @@
-# 测评量潮云 Lite
+---
+business: 量潮云
+category: 测评
+status: 待认领
+published: true
+requirement: precise
+acceptance: closed
+---
 
-- 业务：量潮云
-- 类别：测评
-- 状态：待认领
+# 测评量潮云 Lite
 
 ## 任务背景
 

@@ -1,8 +1,11 @@
-# 网站测评
+---
+category: 测评
+object: 已上线的量潮业务平台 Lite 站
+status: open
+published: true
+---
 
-- 类别：测评
-- 对象：已上线的量潮业务平台 Lite 站
-- 状态：开放
+# 网站测评
 
 ## 类别说明
 

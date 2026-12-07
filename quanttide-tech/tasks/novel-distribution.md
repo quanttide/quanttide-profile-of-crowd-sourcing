@@ -1,8 +1,13 @@
-# 小说发行工作室
+---
+business: 小说发行
+category: 发行
+status: 待认领
+published: false
+requirement: semi
+acceptance: semi
+---
 
-- 业务：小说发行
-- 类别：发行
-- 状态：待认领
+# 小说发行工作室
 
 ## 任务背景
 
