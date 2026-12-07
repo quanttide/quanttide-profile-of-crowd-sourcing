@@ -48,6 +48,7 @@ acceptance: semi
 | category | 是 | 对应 `categories/` 下的类别模板名 |
 | status | 是 | 待认领 / 进行中 / 已关闭 |
 | published | 是 | 是否上架到 lite；`false` 表示档案存在但不发布 |
+| summary | 否 | 列表页一句话摘要；缺省取「任务背景」第一句 |
 | requirement | 是 | 两把尺之一：需求的精确程度，取值 `fuzzy` / `semi` / `precise` |
 | acceptance | 是 | 两把尺之二：验收标准的开放程度，取值 `closed` / `semi` / `open` |
 

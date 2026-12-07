@@ -5,6 +5,7 @@ status: 待认领
 published: true
 requirement: semi
 acceptance: semi
+summary: 走一遍 lite.class.quanttide.com，在 qtclass 仓提一个不重复的 Issue 并拿到受理。
 ---
 
 # 给量潮课堂 Lite 提一个 Issue

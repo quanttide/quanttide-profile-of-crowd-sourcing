@@ -5,6 +5,7 @@ status: 待认领
 published: false
 requirement: semi
 acceptance: semi
+summary: 对一部获授权的连载小说做真实发行推广，跑通展示优化、推广发布与反馈复盘。
 ---
 
 # 小说发行工作室
