@@ -1,8 +1,13 @@
-# 测评量潮咨询 Lite
+---
+business: 量潮咨询
+category: 测评
+status: 待认领
+published: true
+requirement: precise
+acceptance: closed
+---
 
-- 业务：量潮咨询
-- 类别：测评
-- 状态：待认领
+# 测评量潮咨询 Lite
 
 ## 任务背景
 

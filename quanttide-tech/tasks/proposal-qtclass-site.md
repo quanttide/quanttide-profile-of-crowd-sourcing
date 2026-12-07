@@ -1,8 +1,13 @@
-# 给量潮课堂 Site 提一个 Issue
+---
+business: 量潮课堂
+category: 提案
+status: 待认领
+published: true
+requirement: semi
+acceptance: semi
+---
 
-- 业务：量潮课堂
-- 类别：提案
-- 状态：待认领
+# 给量潮课堂 Site 提一个 Issue
 
 ## 任务背景
 

@@ -1,8 +1,11 @@
-# 作品发行
+---
+category: 发行
+object: 已获授权的作品
+status: open
+published: false
+---
 
-- 类别：发行
-- 对象：已获授权的作品
-- 状态：开放
+# 作品发行
 
 ## 类别说明
 
